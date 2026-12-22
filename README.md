@@ -107,5 +107,5 @@ Its objective is to help learners move beyond receiving explanations to applying
 
 For openPAT, this is an application of a broader idea: AI should be able to contribute to completing meaningful tasks, not just generating text about them.
 
-Read our documentation at:-
-https://docsopenpat.vercel.app/
+Read our documentation at:-docs.openpat.club
+Open the PAT website: openpat.club
